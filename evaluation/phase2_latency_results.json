@@ -1,0 +1,33 @@
+{
+  "k": 10,
+  "chunks": 79,
+  "query_count": 6,
+  "verified_queries": 0,
+  "quality_blocker": "No human-verified relevance judgments",
+  "methods": {
+    "and": {
+      "p50_ms": 0.01345,
+      "p95_ms": 0.0252,
+      "latency_samples": 600,
+      "quality": null
+    },
+    "or": {
+      "p50_ms": 0.02,
+      "p95_ms": 0.0475,
+      "latency_samples": 600,
+      "quality": null
+    },
+    "tfidf": {
+      "p50_ms": 0.0227,
+      "p95_ms": 0.0671,
+      "latency_samples": 600,
+      "quality": null
+    },
+    "bm25": {
+      "p50_ms": 0.0224,
+      "p95_ms": 0.0501,
+      "latency_samples": 600,
+      "quality": null
+    }
+  }
+}

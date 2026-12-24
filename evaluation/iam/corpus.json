@@ -1,0 +1,166 @@
+{
+  "id": "iam-policy-eval-v1",
+  "frozen_on": "2026-12-09",
+  "reference": {
+    "snapshot": "nist-csf-2.0.pdf",
+    "sha256": "3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c",
+    "bytes": 1518858,
+    "source": {
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "publisher": "National Institute of Standards and Technology",
+      "kind": "framework",
+      "retrieved_at": "2026-12-09T13:43:05.890018Z",
+      "publication_version": "2.0",
+      "publication_date": "2024-02-26",
+      "verified_fields": [
+        "title",
+        "publisher",
+        "publication_version",
+        "publication_date"
+      ],
+      "metadata_notes": "Title, publisher, version and date inspected on the official PDF title page on 2026-12-09. Version 2.0 is the framework version; NIST publication identifier is CSWP 29.",
+      "license_status": "needs_human_confirmation",
+      "license_notes": "Official NIST publication links to NIST licensing statements. Confirm applicable terms and any third-party material before redistribution; corpus is excluded from Git.",
+      "license_url": "https://www.nist.gov/open/license"
+    }
+  },
+  "documents": [
+    {
+      "key": "cmu-information-security",
+      "split": "development",
+      "snapshot": "cmu-information-security.html",
+      "sha256": "8570e88c3450e1a2257d48c28008f243f9f4cabbc0e25ac8fd95deabdafaca4d",
+      "bytes": 65838,
+      "source": {
+        "source_url": "https://www.cmu.edu/policies/information-technology/information-security-policy.html",
+        "title": "Information Security Policy",
+        "publisher": "Carnegie Mellon University",
+        "kind": "organizational_policy",
+        "retrieved_at": "2026-12-09T13:43:08.183465Z",
+        "publication_version": "unknown",
+        "publication_date": "2008-12-17",
+        "verified_fields": [
+          "title",
+          "publisher",
+          "publication_date"
+        ],
+        "metadata_notes": "Official policy page inspected on 2026-12-09. Publication date denotes initial approval, not the date of the current content. The page reports administrative changes in July 2018 and September 2024. No numbered publication version is stated. Review dates are not publication versions.",
+        "license_status": "needs_human_confirmation",
+        "license_notes": "Publicly accessible university policy; no redistribution license verified. Human confirmation required before redistribution; corpus is excluded from Git.",
+        "license_url": null
+      },
+      "document_id": "doc_0461415dc69976d36291cf5e14f2391273ce83c5e57f25f42348429e17f80538",
+      "version_id": "ver_b2dc9194947d64e045e4ee9e812734daee772c6a11537fe90c965cf9902a55d5"
+    },
+    {
+      "key": "txstate-iam",
+      "split": "development",
+      "snapshot": "txstate-iam.html",
+      "sha256": "75717545b1c896d5a3bdc3153e39c9abee2b07ecc567f4319010919b57f1f018",
+      "bytes": 55525,
+      "source": {
+        "source_url": "https://policies.txst.edu/university-policies/04-01-02.html",
+        "title": "Information Resources Identity and Access Management",
+        "publisher": "Texas State University",
+        "kind": "organizational_policy",
+        "retrieved_at": "2026-12-09T16:52:03.830069Z",
+        "publication_version": "Issue No. 11",
+        "publication_date": "2025-10-31",
+        "verified_fields": [
+          "title",
+          "publisher",
+          "publication_version",
+          "publication_date"
+        ],
+        "metadata_notes": "UPPS 04.01.02, Issue No. 11, effective October 31, 2025. Date is the published effective date. Verified against the captured publisher document on 2026-12-09.",
+        "license_status": "needs_human_confirmation",
+        "license_notes": "Public publisher source. No redistribution license verified. Human confirmation required before redistribution.",
+        "license_url": null
+      },
+      "document_id": "doc_be5f00c02088e5df28baad5ac93dd2ccfcf71f89133f6e04209ac064e0b04460",
+      "version_id": "ver_06ce22c2be78291b0d5dd6b3c3cea6fdb4c0ea5869d2c95186021d9069ba19f4"
+    },
+    {
+      "key": "odu-access",
+      "split": "validation",
+      "snapshot": "odu-access.pdf",
+      "sha256": "f380ed069233ed5246d28edee467e5f360ba9d1521df342ae7414df01c17845e",
+      "bytes": 229349,
+      "source": {
+        "source_url": "https://www.odu.edu/sites/default/files/documents/univ-3501.pdf",
+        "title": "Information Technology Access Control Policy",
+        "publisher": "Old Dominion University",
+        "kind": "organizational_policy",
+        "retrieved_at": "2026-12-09T16:52:27.622065Z",
+        "publication_version": "2022-05-10 revision",
+        "publication_date": "2022-05-10",
+        "verified_fields": [
+          "title",
+          "publisher",
+          "publication_version",
+          "publication_date"
+        ],
+        "metadata_notes": "Policy #3501 is the identifier. The publisher labels May 10, 2022 the date of current revision or creation and lists it in its revision history. Verified against the captured publisher document on 2026-12-09.",
+        "license_status": "needs_human_confirmation",
+        "license_notes": "Public publisher source. No redistribution license verified. Human confirmation required before redistribution.",
+        "license_url": null
+      },
+      "document_id": "doc_71b55037580098e6a98eb3744a8b45c84b3bdf3cf11ee4dbf20438f2fb16e1a9",
+      "version_id": "ver_3e725b8acf60e34a0a97fe19685d0eb42d0b8e72485967bf14d56e53ad09deea"
+    },
+    {
+      "key": "richmond-iam",
+      "split": "test",
+      "snapshot": "richmond-iam.pdf",
+      "sha256": "f0f16134792ce725699ce6b42fe8e6f17ae6e57f610f23c9e30dac0532c25715",
+      "bytes": 275300,
+      "source": {
+        "source_url": "https://policy.richmond.edu/documents/policy-pdfs/Public/Information-Services/identity_and_access_management_policy.pdf",
+        "title": "Identity and Access Management Policy",
+        "publisher": "University of Richmond",
+        "kind": "organizational_policy",
+        "retrieved_at": "2026-12-09T16:52:00.400147Z",
+        "publication_version": "unknown",
+        "publication_date": "2025-10-10",
+        "verified_fields": [
+          "title",
+          "publisher",
+          "publication_date"
+        ],
+        "metadata_notes": "IRM-4009 is the policy identifier, not a version. Published approval and effective dates are both October 10, 2025. No explicit version appears. Verified against the captured publisher document on 2026-12-09.",
+        "license_status": "needs_human_confirmation",
+        "license_notes": "Public publisher source. No redistribution license verified. Human confirmation required before redistribution.",
+        "license_url": null
+      },
+      "document_id": "doc_6f8f5c008fced8512591029dfb2556c4f7e816e6c4764e6b245eaec37909730f",
+      "version_id": "ver_eca211f338a2689cc1a3cdf45afa162b2fc37ceacd7612e95606396437bde67f"
+    },
+    {
+      "key": "stanford-auth",
+      "split": "test",
+      "snapshot": "stanford-auth.html",
+      "sha256": "bd715654d62383e91d881475c64c9035a8b32714a018ce10f5f35e1186b14e0c",
+      "bytes": 58083,
+      "source": {
+        "source_url": "https://adminguide.stanford.edu/chapters/computing/identification-and-authentication/identification-and-authentication-systems",
+        "title": "Identification and Authentication Systems",
+        "publisher": "Stanford University",
+        "kind": "organizational_policy",
+        "retrieved_at": "2026-12-09T16:52:05.860376Z",
+        "publication_version": "unknown",
+        "publication_date": null,
+        "verified_fields": [
+          "title",
+          "publisher"
+        ],
+        "metadata_notes": "Administrative Guide Memo 6.4.1 is the identifier, not a version. The page shows last updated February 6, 2017. Original publication date and version are not stated. Verified against the captured publisher document on 2026-12-09.",
+        "license_status": "needs_human_confirmation",
+        "license_notes": "Public publisher source. No redistribution license verified. Human confirmation required before redistribution.",
+        "license_url": null
+      },
+      "document_id": "doc_91db1ce87ae6063e995215c0917f652d2bad9ee58af7ee0911ed696d3ca12558",
+      "version_id": "ver_3359d95317ba2fe67887cd5ed1d50be30a146702e548144d6ef5b4f1158beaa5"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "checked_at": "2026-12-09T13:50:27.300997+00:00",
+  "python": "3.12.16",
+  "platform": "Windows",
+  "purpose": "Phase 1 acceptance smoke checks",
+  "sources": [
+    {
+      "key": "nist-csf-2.0",
+      "sha256": "3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c",
+      "bytes": 1518858,
+      "provenance": {
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+        "publisher": "National Institute of Standards and Technology",
+        "kind": "framework",
+        "retrieved_at": "2026-12-09T13:43:05.890018Z",
+        "publication_version": "2.0",
+        "publication_date": "2024-02-26",
+        "verified_fields": [
+          "title",
+          "publisher",
+          "publication_version",
+          "publication_date"
+        ],
+        "metadata_notes": "Title, publisher, version and date inspected on the official PDF title page on 2026-12-09. Version 2.0 is the framework version; NIST publication identifier is CSWP 29.",
+        "license_status": "needs_human_confirmation",
+        "license_notes": "Official NIST publication links to NIST licensing statements. Confirm applicable terms and any third-party material before redistribution; corpus is excluded from Git.",
+        "license_url": "https://www.nist.gov/open/license"
+      },
+      "strategies": [
+        {
+          "configuration": {
+            "strategy": "fixed",
+            "chunk_size": 256,
+            "overlap": 32
+          },
+          "chunks": 57,
+          "segments": 32,
+          "document_id": "doc_ad4749d45da5a8f767db6378b8dc8382feef40f420416a77fd30bd4f47dde61a",
+          "version_id": "ver_9c40b41d69c9e055875c34baf875bf136ef7b27574c5a8e5094dc158672c6eb7",
+          "processing_id": "proc_e42f2ee33efc94bf59abe88e098c2015727231c79fd47eff89eb876524d46cde",
+          "parser_signature": "ingestion-v1:pymupdf-1.28.2",
+          "duplicate_stable": true,
+          "spans_reconstruct_exactly": true,
+          "raw_bytes_preserved": true,
+          "provenance_complete": true
+        },
+        {
+          "configuration": {
+            "strategy": "structure",
+            "chunk_size": 256,
+            "overlap": 32
+          },
+          "chunks": 67,
+          "segments": 32,
+          "document_id": "doc_ad4749d45da5a8f767db6378b8dc8382feef40f420416a77fd30bd4f47dde61a",
+          "version_id": "ver_9c40b41d69c9e055875c34baf875bf136ef7b27574c5a8e5094dc158672c6eb7",
+          "processing_id": "proc_83efe7c7186f3b1aadef139e5c53c284718481ad08f3acb3b2425d0d5eee3c8e",
+          "parser_signature": "ingestion-v1:pymupdf-1.28.2",
+          "duplicate_stable": true,
+          "spans_reconstruct_exactly": true,
+          "raw_bytes_preserved": true,
+          "provenance_complete": true
+        }
+      ]
+    },
+    {
+      "key": "cmu-information-security",
+      "sha256": "8570e88c3450e1a2257d48c28008f243f9f4cabbc0e25ac8fd95deabdafaca4d",
+      "bytes": 65838,
+      "provenance": {
+        "source_url": "https://www.cmu.edu/policies/information-technology/information-security-policy.html",
+        "title": "Information Security Policy",
+        "publisher": "Carnegie Mellon University",
+        "kind": "organizational_policy",
+        "retrieved_at": "2026-12-09T13:43:08.183465Z",
+        "publication_version": "unknown",
+        "publication_date": "2008-12-17",
+        "verified_fields": [
+          "title",
+          "publisher",
+          "publication_date"
+        ],
+        "metadata_notes": "Official policy page inspected on 2026-12-09. Publication date denotes initial approval, not the date of the current content. The page reports administrative changes in July 2018 and September 2024. No numbered publication version is stated. Review dates are not publication versions.",
+        "license_status": "needs_human_confirmation",
+        "license_notes": "Publicly accessible university policy; no redistribution license verified. Human confirmation required before redistribution; corpus is excluded from Git.",
+        "license_url": null
+      },
+      "strategies": [
+        {
+          "configuration": {
+            "strategy": "fixed",
+            "chunk_size": 256,
+            "overlap": 32
+          },
+          "chunks": 6,
+          "segments": 9,
+          "document_id": "doc_0461415dc69976d36291cf5e14f2391273ce83c5e57f25f42348429e17f80538",
+          "version_id": "ver_b2dc9194947d64e045e4ee9e812734daee772c6a11537fe90c965cf9902a55d5",
+          "processing_id": "proc_fd3508c55e65a5194212867e65109a02c69b8a93d818b5b9c4f5a84077244bf1",
+          "parser_signature": "ingestion-v1:pymupdf-1.28.2",
+          "duplicate_stable": true,
+          "spans_reconstruct_exactly": true,
+          "raw_bytes_preserved": true,
+          "provenance_complete": true
+        },
+        {
+          "configuration": {
+            "strategy": "structure",
+            "chunk_size": 256,
+            "overlap": 32
+          },
+          "chunks": 12,
+          "segments": 9,
+          "document_id": "doc_0461415dc69976d36291cf5e14f2391273ce83c5e57f25f42348429e17f80538",
+          "version_id": "ver_b2dc9194947d64e045e4ee9e812734daee772c6a11537fe90c965cf9902a55d5",
+          "processing_id": "proc_464b29e3dc6c181d7ba10fc5e1f98a862ed590e2d03c29be5b954588f2c14af5",
+          "parser_signature": "ingestion-v1:pymupdf-1.28.2",
+          "duplicate_stable": true,
+          "spans_reconstruct_exactly": true,
+          "raw_bytes_preserved": true,
+          "provenance_complete": true
+        }
+      ]
+    }
+  ],
+  "store_counts": {
+    "documents": 2,
+    "versions": 2,
+    "ingestions": 4,
+    "chunks": 142
+  },
+  "status": "passed"
+}

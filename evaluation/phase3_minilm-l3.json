@@ -1,0 +1,51 @@
+{
+  "measured_at": "2026-12-09T15:25:13.278255+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 124 Stepping 0, AuthenticAMD",
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cpu",
+    "sentence-transformers": "5.7.0",
+    "transformers": "4.57.6"
+  },
+  "model": "sentence-transformers/paraphrase-MiniLM-L3-v2",
+  "revision": "4ca70771034acceecb2e72475f72050fcdde4ddc",
+  "dimension": 384,
+  "cpu_threads": 2,
+  "batch_size": 16,
+  "runs": [
+    [
+      "ver_9c40b41d69c9e055875c34baf875bf136ef7b27574c5a8e5094dc158672c6eb7",
+      "proc_83efe7c7186f3b1aadef139e5c53c284718481ad08f3acb3b2425d0d5eee3c8e"
+    ],
+    [
+      "ver_b2dc9194947d64e045e4ee9e812734daee772c6a11537fe90c965cf9902a55d5",
+      "proc_464b29e3dc6c181d7ba10fc5e1f98a862ed590e2d03c29be5b954588f2c14af5"
+    ]
+  ],
+  "chunks": 79,
+  "max_model_tokens": 128,
+  "truncated_chunks": 62,
+  "build_seconds": [
+    1.3143188000000237,
+    1.3414886999998998,
+    1.3512210000000096
+  ],
+  "peak_process_rss_bytes": 514408448,
+  "in_memory_vector_bytes": 242688,
+  "index_file_bytes": 908880,
+  "search_metric": "cosine",
+  "k": 10,
+  "queries": 6,
+  "latency_samples": 60,
+  "query_embedding_and_search": {
+    "p50_ms": 6.023050000010244,
+    "p95_ms": 7.322099999896636
+  },
+  "exact_search_only": {
+    "p50_ms": 0.2028499999937594,
+    "p95_ms": 0.25360000006457994
+  },
+  "quality_blocker": "No human-verified relevance judgments"
+}

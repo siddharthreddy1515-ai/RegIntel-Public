@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "regintel"
+version = "0.1.0"
+description = "Evidence-grounded security policy assessment and NIST framework change impact"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2,<3",
+    "pydantic>=2.10,<3",
+    "pymupdf>=1.25,<2",
+]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers>=5.7,<6", "torch>=2.6,<3", "transformers>=4.57,<5"]
+ui = ["streamlit>=1.56,<2"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }
+
+[project.scripts]
+regintel = "regintel.cli:main"
+
+[dependency-groups]
+dev = [
+    "psutil>=6,<9",
+    "pytest>=8.3,<10",
+    "rank-bm25==0.2.2",
+    "ruff>=0.11,<1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["real_sources: opt-in tests requiring the downloaded public corpus"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

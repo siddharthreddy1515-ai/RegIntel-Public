@@ -1,0 +1,36 @@
+[
+  {
+    "key": "nist-csf-2.0",
+    "filename": "nist-csf-2.0.pdf",
+    "reviewed_sha256": "3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c",
+    "media_type": "application/pdf",
+    "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+    "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+    "publisher": "National Institute of Standards and Technology",
+    "kind": "framework",
+    "publication_version": "2.0",
+    "publication_date": "2024-02-26",
+    "verified_fields": ["title", "publisher", "publication_version", "publication_date"],
+    "metadata_notes": "Title, publisher, version and date inspected on the official PDF title page on 2026-12-09. Version 2.0 is the framework version; NIST publication identifier is CSWP 29.",
+    "license_status": "needs_human_confirmation",
+    "license_notes": "Official NIST publication links to NIST licensing statements. Confirm applicable terms and any third-party material before redistribution; corpus is excluded from Git.",
+    "license_url": "https://www.nist.gov/open/license"
+  },
+  {
+    "key": "cmu-information-security",
+    "filename": "cmu-information-security.html",
+    "reviewed_sha256": "8570e88c3450e1a2257d48c28008f243f9f4cabbc0e25ac8fd95deabdafaca4d",
+    "media_type": "text/html",
+    "source_url": "https://www.cmu.edu/policies/information-technology/information-security-policy.html",
+    "title": "Information Security Policy",
+    "publisher": "Carnegie Mellon University",
+    "kind": "organizational_policy",
+    "publication_version": "unknown",
+    "publication_date": "2008-12-17",
+    "verified_fields": ["title", "publisher", "publication_date"],
+    "metadata_notes": "Official policy page inspected on 2026-12-09. Publication date denotes initial approval, not the date of the current content. The page reports administrative changes in July 2018 and September 2024. No numbered publication version is stated. Review dates are not publication versions.",
+    "license_status": "needs_human_confirmation",
+    "license_notes": "Publicly accessible university policy; no redistribution license verified. Human confirmation required before redistribution; corpus is excluded from Git.",
+    "license_url": null
+  }
+]

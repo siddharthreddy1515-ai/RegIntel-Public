@@ -1,0 +1,97 @@
+[
+  {
+    "document": "cmu-information-security",
+    "chunks": 12,
+    "lengths": [
+      31,
+      71.5,
+      256.0,
+      256
+    ],
+    "over_limit": 0,
+    "midword": 1,
+    "orphan": 0,
+    "boilerplate": 2,
+    "provenance_failures": 0,
+    "ingestion_s": 0.5076,
+    "indexing_s": 0.5563,
+    "bm25_ms": 0.0232,
+    "inventory_sha256": "68b616627a1e990d172db756f749b956f640d6f60761401f5396a84bf53a3caf"
+  },
+  {
+    "document": "txstate-iam",
+    "chunks": 26,
+    "lengths": [
+      10,
+      256.0,
+      256.0,
+      256
+    ],
+    "over_limit": 0,
+    "midword": 2,
+    "orphan": 1,
+    "boilerplate": 3,
+    "provenance_failures": 0,
+    "ingestion_s": 0.5143,
+    "indexing_s": 1.266,
+    "bm25_ms": 0.0195,
+    "inventory_sha256": "7eea09b7c6c7736ea89b10c47a0eaab27d62ed9084c0a3749d5eb57c73b0a0fe"
+  },
+  {
+    "document": "odu-access",
+    "chunks": 7,
+    "lengths": [
+      13,
+      253.0,
+      256.0,
+      256
+    ],
+    "over_limit": 0,
+    "midword": 0,
+    "orphan": 0,
+    "boilerplate": 0,
+    "provenance_failures": 0,
+    "ingestion_s": 0.5459,
+    "indexing_s": 0.3025,
+    "bm25_ms": 0.0188,
+    "inventory_sha256": "bb93141f69d921bdaa3f1cc7e1ebfbf56010461b5ac89f62f0743a63af2fc9a3"
+  },
+  {
+    "document": "richmond-iam",
+    "chunks": 14,
+    "lengths": [
+      55,
+      256.0,
+      256.0,
+      256
+    ],
+    "over_limit": 0,
+    "midword": 0,
+    "orphan": 0,
+    "boilerplate": 0,
+    "provenance_failures": 0,
+    "ingestion_s": 0.6001,
+    "indexing_s": 0.7108,
+    "bm25_ms": 0.0177,
+    "inventory_sha256": "6836042a9cd6fc851da209cfa3328c7ffc32989ec4ade629dce66663bcf62e8b"
+  },
+  {
+    "document": "stanford-auth",
+    "chunks": 60,
+    "lengths": [
+      4,
+      41.0,
+      115.8499999999999,
+      255
+    ],
+    "over_limit": 0,
+    "midword": 0,
+    "orphan": 12,
+    "boilerplate": 3,
+    "provenance_failures": 0,
+    "ingestion_s": 0.5625,
+    "indexing_s": 1.0676,
+    "bm25_ms": 0.0134,
+    "inventory_sha256": "7ebbc40d4b1ee8cf99abb57bbd935e031d6fed808fe548de0781154161425455"
+  }
+]
