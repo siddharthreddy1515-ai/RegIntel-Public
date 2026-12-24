@@ -10,8 +10,6 @@
 
 The application is intended for security analysts, compliance analysts and Governance, Risk and Compliance (GRC) professionals.
 
-It is not a generic RAG chatbot.
-
 ## 2. Project scope
 
 - Primary framework: NIST CSF 2.0.
@@ -203,41 +201,12 @@ NIST Frameworks + Organizational Policies
           /               \
      Gap Analysis     Change Impact
           \               /
-           FastAPI Backend
+           Python APIs
                   |
           Analyst Interface
 ```
 
-Proposed repository structure:
-
-```text
-regintel/
-├── AGENTS.md
-├── README.md
-├── pyproject.toml
-├── .gitignore
-├── .env.example
-├── src/
-│   └── regintel/
-│       ├── ingestion/
-│       ├── retrieval/
-│       ├── assessment/
-│       ├── evidence/
-│       ├── change_impact/
-│       ├── storage/
-│       └── api/
-├── tests/
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── evaluation/
-├── evaluation/
-├── experiments/
-├── docs/
-└── frontend/
-```
-
-This structure is provisional. Create modules and directories only when needed. Do not populate the repository with unnecessary empty abstractions.
+See the [architecture](ARCHITECTURE.md) for component boundaries and data flow.
 
 ## 6. Implementation phases and acceptance criteria
 
@@ -388,28 +357,6 @@ The local Streamlit workspace covers document ingestion, search, evidence
 inspection, assessment, human absence attestation and change impact reporting.
 It reuses the existing Python APIs and SQLite store.
 
-### Later application and deployment work
-
-Implement:
-
-- FastAPI endpoints.
-- SQLite persistence.
-- Minimal analyst interface.
-- Human review workflow.
-- Audit history.
-- Docker configuration.
-- GitHub Actions.
-
-Acceptance criteria:
-
-- End-to-end document assessment works.
-- Findings and citations are accessible through the interface.
-- Human review decisions persist.
-- Invalid requests and processing failures return appropriate errors.
-- Docker execution succeeds.
-- CI runs automated tests.
-- Secrets are excluded from version control.
-
 ### Phase 9 — Final evaluation
 
 Implement and execute:
@@ -474,25 +421,13 @@ Performance:
 
 Only report metrics that have actually been measured.
 
-## 8. Engineering reference
-
-VisionQuest:
-
-https://github.com/akshaykasturi/HCLTECH_Hackathon_VisionQuest
-
-Consult this repository for evaluation methodology and documentation standards only if accessible.
-
-Do not copy its implementation or speculate about inaccessible repository content.
-
 ## Final implementation status
 
 The local workspace, CLI, full-policy review and IAM change comparison are
 implemented. The [final report](FINAL_REPORT.md) summarizes completed development
-experiments and assisted review. Held-out evaluation, independently verified
+experiments and assisted review. Held-out IAM evaluation, independently verified
 classification and policy-impact metrics, and deployment remain outside
 the delivered prototype.
-The prototype is complete. The GitHub repository remains private while
-third-party reuse rights and licensing clearance remain unresolved.
 
 ## Corpus and evaluation revision 2
 

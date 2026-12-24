@@ -357,9 +357,8 @@ attestation.
    exact search. Retain raw timing samples and compare identical boundaries.
 4. Keep private documents and credentials outside Git. The [manifest](../evaluation/iam-v2/corpus.json)
    records licensing uncertainty. Public availability alone does not establish
-   permission to redistribute the policies or excerpts. Review screenshot and
-   benchmark excerpt rights and choose a repository license before public
-   redistribution. The final GitHub repository uses private visibility.
+   permission to redistribute the policies or excerpts. See the
+   [third-party notices](../THIRD_PARTY_NOTICES.md) for source terms.
 
 AI-assisted development tools supported engineering, tests and documentation.
 The final report consolidates existing measurements and the verified local demo.

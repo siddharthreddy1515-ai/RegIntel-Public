@@ -273,17 +273,4 @@ for retrieval. Respect CC BY-NC 2.0 and underlying publication rights.
 No abstracts, claims, qrels or weights are distributed. The four pinned
 model cards declare Apache-2.0. The aggregate measurements do not license
 reuse of the underlying collections.
-
-### Distribution boundary
-
-This source tree contains dependency declarations and original benchmark
-code. No dependency wheels are bundled. [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html)
-is directly imported. [Artifex](https://artifex.com/licensing) offers AGPLv3
-and commercial routes. The recommended open-source option requires owner
-approval of AGPLv3, corresponding source, license and notice preservation
-and review of network source-offer obligations. No license is assigned here.
-Windows dependency metadata shows predominantly permissive BSD, Apache and
-MIT terms including the main numerical and inference libraries. Check
-file-level MPL obligations for certifi and tqdm, regex's combined terms
-and bundled native notices before any binary distribution. The metadata
-review cannot clear arbitrary future builds.
+See the [third-party notices](../THIRD_PARTY_NOTICES.md) for redistribution terms.

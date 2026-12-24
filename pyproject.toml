@@ -5,6 +5,10 @@ build-backend = "hatchling.build"
 [project]
 name = "regintel"
 version = "0.1.0"
+authors = [{ name = "Siddharth Reddy" }]
+maintainers = [{ name = "Siddharth Reddy" }]
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 description = "Evidence-grounded security policy assessment and NIST framework change impact"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"

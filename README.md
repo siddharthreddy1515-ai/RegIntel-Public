@@ -1,5 +1,7 @@
 # RegIntel
 
+Created and maintained by **Siddharth Reddy**.
+
 RegIntel is a local security policy assessment and regulatory change-impact
 workspace. It compares NIST CSF 1.1 and 2.0, retrieves evidence from versioned
 identity and access management (IAM) policies, and identifies provisions that
@@ -169,6 +171,14 @@ cached-model tests are opt-in. See [evaluation notes](docs/EVALUATION.md).
 small corpora. The full-policy gate is 12,000 serialized characters. Source
 documents, model files, databases and completed worksheets stay local.
 Confirm reuse rights before redistributing excerpts or screenshots.
+
+## License
+
+Copyright (C) 2026 Siddharth Reddy. Original RegIntel code is licensed under
+the [GNU Affero General Public License, version 3 only](LICENSE)
+(`AGPL-3.0-only`) and provided without warranty. Dependencies, model weights,
+datasets and external publications retain their own terms. See the
+[third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## AI assistance
 
